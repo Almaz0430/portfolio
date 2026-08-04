@@ -6,7 +6,7 @@ const easeOutExpo = [0.16, 1, 0.3, 1] as const;
 
 export function Hero() {
   return (
-    <section className="relative w-full overflow-hidden bg-ink text-bone">
+    <section className="relative w-full overflow-hidden bg-ink/82 text-bone">
       <div className="relative h-[56svh] min-h-[380px] max-h-[680px] w-full overflow-hidden">
         <img
           src="/background.png"

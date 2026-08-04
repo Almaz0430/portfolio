@@ -128,7 +128,7 @@ export function SelectedWork() {
   return (
     <section
       id="work"
-      className="relative w-full bg-ink-deep px-6 py-28 md:px-12 md:py-40"
+      className="relative w-full bg-ink-deep/82 px-6 py-28 md:px-12 md:py-40"
     >
       <div className="mx-auto max-w-[1280px]">
       <Reveal>

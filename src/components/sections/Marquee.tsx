@@ -43,7 +43,7 @@ export function Marquee() {
   return (
     <section
       aria-label="Статус"
-      className="relative w-full overflow-hidden border-y border-bone/10 bg-ink-deep py-7 md:py-9"
+      className="relative w-full overflow-hidden border-y border-bone/10 bg-ink-deep/95 py-7 md:py-9"
     >
       <div className="flex w-max animate-marquee items-center gap-12 md:gap-20">
         <Row />

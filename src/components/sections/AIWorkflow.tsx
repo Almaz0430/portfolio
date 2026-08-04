@@ -47,7 +47,7 @@ export function AIWorkflow() {
   return (
     <section
       id="workflow"
-      className="relative w-full overflow-hidden bg-ink-deep px-6 py-28 md:px-12 md:py-40"
+      className="relative w-full overflow-hidden bg-ink-deep/82 px-6 py-28 md:px-12 md:py-40"
     >
       <div className="pointer-events-none absolute inset-0 opacity-60">
         <div className="absolute -top-1/4 left-1/2 h-[60vmax] w-[60vmax] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(79,169,255,0.10)_0%,transparent_55%)] blur-3xl" />

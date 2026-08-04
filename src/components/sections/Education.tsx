@@ -11,7 +11,7 @@ export function Education() {
   return (
     <section
       id="education"
-      className="relative w-full bg-ink-deep px-6 py-28 md:px-12 md:py-40"
+      className="relative w-full bg-ink-deep/82 px-6 py-28 md:px-12 md:py-40"
     >
       <div className="mx-auto max-w-[1280px]">
       <Reveal>
