@@ -1,11 +1,9 @@
 const ITEMS = [
-  "Available for hire",
-  "Open to remote",
-  "Ready to relocate",
   "Fullstack",
   "AI-native workflow",
   "Next.js · Python · WebRTC",
-  "Astana — Worldwide",
+  "Django · PostgreSQL · Docker",
+  "TypeScript · Tailwind CSS · CI/CD",
 ];
 
 function Row() {
@@ -44,14 +42,13 @@ function Star() {
 export function Marquee() {
   return (
     <section
-      aria-label="Status banner"
+      aria-label="Статус"
       className="relative w-full overflow-hidden border-y border-bone/10 bg-ink-deep py-7 md:py-9"
     >
       <div className="flex w-max animate-marquee items-center gap-12 md:gap-20">
         <Row />
         <Row />
       </div>
-      {/* Edge fades */}
       <div className="pointer-events-none absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-ink-deep to-transparent md:w-40" />
       <div className="pointer-events-none absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-ink-deep to-transparent md:w-40" />
     </section>

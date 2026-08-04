@@ -69,7 +69,7 @@ export function VideoBackground({ src = VIDEO_SRC, brightness = 0.55 }: Props) {
       />
 
       {/* Brand color cast — gold side glow + violet counter-glow */}
-      <div className="absolute inset-0 mix-blend-overlay opacity-40 bg-[radial-gradient(circle_at_85%_25%,rgba(212,165,116,0.35)_0%,transparent_45%)]" />
+      <div className="absolute inset-0 mix-blend-overlay opacity-40 bg-[radial-gradient(circle_at_85%_25%,rgba(79,169,255,0.35)_0%,transparent_45%)]" />
       <div className="absolute inset-0 mix-blend-overlay opacity-30 bg-[radial-gradient(circle_at_10%_85%,rgba(91,58,168,0.35)_0%,transparent_45%)]" />
 
       {/* Dark scrim — bottom-heavy so type stays legible */}

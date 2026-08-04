@@ -2,9 +2,9 @@ import { Reveal, RevealGroup, RevealItem } from "../ui/Reveal";
 import { SectionLabel } from "../ui/SectionLabel";
 
 const LANGUAGES = [
-  { lang: "Kazakh", level: "Native", bars: 5 },
-  { lang: "Russian", level: "Native", bars: 5 },
-  { lang: "English", level: "B1 — B2", bars: 3 },
+  { lang: "Казахский", level: "Родной", bars: 5 },
+  { lang: "Русский", level: "Родной", bars: 5 },
+  { lang: "Английский", level: "B1 — B2", bars: 3 },
 ];
 
 export function Education() {
@@ -13,16 +13,16 @@ export function Education() {
       id="education"
       className="relative w-full bg-ink-deep px-6 py-28 md:px-12 md:py-40"
     >
+      <div className="mx-auto max-w-[1280px]">
       <Reveal>
-        <SectionLabel index="06" title="Education & Languages" />
+        <SectionLabel index="06" title="Образование и языки" />
       </Reveal>
 
       <div className="mt-16 grid grid-cols-1 gap-16 md:mt-20 md:grid-cols-12 md:gap-20">
-        {/* Education */}
         <div className="md:col-span-7">
           <Reveal delay={0.05}>
             <div className="font-mono text-[11px] uppercase tracking-[0.32em] text-bone/45">
-              Sep 2022 — 2026 · Astana, Kazakhstan
+              Сен 2022 — 2026 · Астана, Казахстан
             </div>
           </Reveal>
 
@@ -35,40 +35,39 @@ export function Education() {
           <Reveal delay={0.18}>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-bone/65 md:text-lg">
               <span className="font-serif-italic italic text-gold">
-                Bachelor
+                Бакалавриат
               </span>{" "}
-              — Information Technology / Data Science. Foundations in
-              algorithms, systems, data and product engineering.
+              — Информационные технологии / Data Science. Основы алгоритмов,
+              систем, работы с данными и разработки цифровых продуктов.
             </p>
           </Reveal>
         </div>
 
-        {/* Languages */}
         <div className="md:col-span-5">
           <Reveal delay={0.1}>
             <div className="font-mono text-[11px] uppercase tracking-[0.32em] text-bone/45">
-              Spoken
+              Языки
             </div>
           </Reveal>
 
           <RevealGroup className="mt-6 space-y-5" stagger={0.08}>
-            {LANGUAGES.map((l) => (
-              <RevealItem key={l.lang}>
+            {LANGUAGES.map((language) => (
+              <RevealItem key={language.lang}>
                 <div className="flex items-center justify-between gap-6 border-t border-bone/10 py-4">
                   <div className="flex flex-col">
                     <span className="font-display text-2xl text-bone md:text-3xl">
-                      {l.lang}
+                      {language.lang}
                     </span>
                     <span className="mt-1 font-mono text-[10px] uppercase tracking-[0.32em] text-bone/45">
-                      {l.level}
+                      {language.level}
                     </span>
                   </div>
                   <div className="flex gap-1.5">
-                    {Array.from({ length: 5 }).map((_, i) => (
+                    {Array.from({ length: 5 }).map((_, index) => (
                       <span
-                        key={i}
+                        key={index}
                         className={`block h-2.5 w-2.5 rounded-full ${
-                          i < l.bars ? "bg-gold" : "bg-bone/15"
+                          index < language.bars ? "bg-gold" : "bg-bone/15"
                         }`}
                       />
                     ))}
@@ -78,6 +77,7 @@ export function Education() {
             ))}
           </RevealGroup>
         </div>
+      </div>
       </div>
     </section>
   );

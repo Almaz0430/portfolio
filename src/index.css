@@ -10,8 +10,8 @@
   html,
   body,
   #root {
-    background-color: #0a0a0b;
-    color: #f5f2ec;
+    background-color: #0b0b0f;
+    color: #f4f2ff;
   }
 
   html {
@@ -28,8 +28,8 @@
   }
 
   ::selection {
-    background: #d4a574;
-    color: #0a0a0b;
+    background: #4fa9ff;
+    color: #0b0b0f;
   }
 
   /* Custom scrollbar (subtle, premium) */
@@ -38,14 +38,14 @@
     height: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: #0a0a0b;
+    background: #0b0b0f;
   }
   ::-webkit-scrollbar-thumb {
-    background: #1c1c22;
+    background: #24212d;
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #22222a;
+    background: #2d2938;
   }
 
   /* Reduced motion */
@@ -101,7 +101,7 @@
   .glow-soft {
     box-shadow:
       0 0 0 1px rgba(245, 242, 236, 0.08),
-      0 12px 40px -8px rgba(212, 165, 116, 0.15);
+      0 12px 40px -8px rgba(79, 169, 255, 0.18);
   }
 
   .border-hairline {

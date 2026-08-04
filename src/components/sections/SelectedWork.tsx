@@ -19,44 +19,44 @@ const PROJECTS: Project[] = [
     title: "Astana International University Portal",
     url: "aiu.kz",
     href: "https://aiu.kz",
-    category: "Fullstack — Education",
-    role: "End-to-end build",
+    category: "Fullstack — Образование",
+    role: "Разработка под ключ",
     description:
-      "Full end-to-end portal serving 11,000+ students. Custom backend architecture, frontend from scratch, educational tools and global academic cooperation features.",
-    meta: "11,000+ students",
+      "Полноценный портал для 11 000+ студентов. Кастомная архитектура бэкенда, фронтенд с нуля, образовательные инструменты и функции для международного академического сотрудничества.",
+    meta: "11 000+ студентов",
   },
   {
     num: "02",
     title: "Valik.kz",
     url: "valik.kz",
     href: "https://valik.kz",
-    category: "E-commerce — Construction",
-    role: "Frontend & integrations",
+    category: "E-commerce — Строительство",
+    role: "Фронтенд и интеграции",
     description:
-      "Multi-category marketplace automating sales and logistics for retail and wholesale clients across Kazakhstan. Complex catalog, order flow, supplier integrations.",
-    meta: "National marketplace",
+      "Многокатегорийный маркетплейс, автоматизирующий продажи и логистику для розничных и оптовых клиентов по всему Казахстану. Сложный каталог, оформление заказов и интеграции с поставщиками.",
+    meta: "Национальный маркетплейс",
   },
   {
     num: "03",
     title: "ProjectManager.kz",
     url: "projectmanager.kz",
     href: "https://projectmanager.kz",
-    category: "SaaS — Construction / BIM",
+    category: "SaaS — Строительство / BIM",
     role: "Fullstack",
     description:
-      "Browser-based SaaS for real-time construction project management — task tracking, analytics and BIM model collaboration without desktop software.",
-    meta: "Real-time + BIM",
+      "Браузерный SaaS для управления строительными проектами в реальном времени: отслеживание задач, аналитика и совместная работа с BIM-моделями без десктопного ПО.",
+    meta: "Реальное время + BIM",
   },
   {
     num: "04",
     title: "kaz-bpla.kz",
     url: "kaz-bpla.kz",
     href: "https://kaz-bpla.kz",
-    category: "Corporate Web — Defense-tech",
-    role: "Design + build",
+    category: "Корпоративный сайт — Defense-tech",
+    role: "Дизайн и разработка",
     description:
-      "Official web presence for a defense-tech company showcasing UAV detection and neutralization systems — EW and physical countermeasures.",
-    meta: "Defense-grade brand",
+      "Официальный сайт компании из сферы defense-tech, представляющий системы обнаружения и нейтрализации БПЛА: радиоэлектронные и физические средства противодействия.",
+    meta: "Бренд для оборонной отрасли",
   },
 ];
 
@@ -70,13 +70,11 @@ function ProjectCard({ project }: { project: Project }) {
       transition={{ type: "spring", stiffness: 250, damping: 24 }}
       className="group relative flex flex-col gap-8 overflow-hidden rounded-2xl border border-bone/10 bg-bone/[0.02] p-8 backdrop-blur-sm transition-colors duration-500 hover:border-bone/25 hover:bg-bone/[0.04] md:p-10"
     >
-      {/* Top row: number + category */}
       <div className="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.32em]">
         <span className="text-gold">{project.num}</span>
         <span className="text-bone/45">{project.category}</span>
       </div>
 
-      {/* Title */}
       <div className="flex-1">
         <h3 className="font-display text-3xl font-medium leading-[1.02] tracking-tight text-bone md:text-5xl">
           {project.title}
@@ -86,7 +84,6 @@ function ProjectCard({ project }: { project: Project }) {
         </p>
       </div>
 
-      {/* Bottom row */}
       <div className="mt-2 flex items-end justify-between border-t border-bone/10 pt-6">
         <div className="flex flex-col gap-1 font-mono text-[10px] uppercase tracking-[0.22em] text-bone/45">
           <span>{project.role}</span>
@@ -98,10 +95,9 @@ function ProjectCard({ project }: { project: Project }) {
         </div>
       </div>
 
-      {/* Hover sheen */}
       <span
         aria-hidden
-        className="pointer-events-none absolute inset-0 -z-0 bg-[radial-gradient(circle_at_70%_30%,rgba(212,165,116,0.12),transparent_55%)] opacity-0 transition-opacity duration-500 group-hover:opacity-100"
+        className="pointer-events-none absolute inset-0 -z-0 bg-[radial-gradient(circle_at_70%_30%,rgba(79,169,255,0.12),transparent_55%)] opacity-0 transition-opacity duration-500 group-hover:opacity-100"
       />
     </motion.a>
   );
@@ -134,12 +130,13 @@ export function SelectedWork() {
       id="work"
       className="relative w-full bg-ink-deep px-6 py-28 md:px-12 md:py-40"
     >
+      <div className="mx-auto max-w-[1280px]">
       <Reveal>
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
-          <SectionLabel index="02" title="Selected Work" />
+          <SectionLabel index="02" title="Избранные проекты" />
           <p className="max-w-md text-balance font-sans text-base text-bone/55 md:text-right">
-            Four production systems shipped across education, e-commerce, SaaS
-            and defense.
+            Четыре production-системы, запущенные в образовании, e-commerce,
+            SaaS и оборонной отрасли.
           </p>
         </div>
       </Reveal>
@@ -154,6 +151,7 @@ export function SelectedWork() {
           </RevealItem>
         ))}
       </RevealGroup>
+      </div>
     </section>
   );
 }

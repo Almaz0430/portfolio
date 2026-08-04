@@ -13,27 +13,27 @@ const ROLES: Role[] = [
   {
     role: "Frontend Engineer",
     company: "1R_Tech",
-    period: "Sep 2025 — Apr 2026",
-    location: "Kazakhstan",
+    period: "Сен 2025 — Апр 2026",
+    location: "Казахстан",
     bullets: [
-      "Built and maintained reusable component libraries — cross-device pixel-perfect accuracy.",
-      "Delivered responsive, accessible UI features with HTML, CSS and TypeScript for web and mobile.",
-      "Integrated Codex and GitHub Copilot into the daily workflow — faster feature delivery, less boilerplate.",
-      "Translated Figma mockups into production-ready interfaces alongside the design team.",
-      "Conducted code reviews and authored shared frontend documentation.",
+      "Разрабатывал и поддерживал библиотеки переиспользуемых компонентов с pixel-perfect точностью на всех устройствах.",
+      "Создавал адаптивные и доступные UI-функции на HTML, CSS и TypeScript для веба и мобильных устройств.",
+      "Интегрировал Codex и GitHub Copilot в ежедневный процесс: быстрее выпускал функции и сокращал объём шаблонного кода.",
+      "Преобразовывал макеты Figma в готовые к продакшену интерфейсы вместе с дизайн-командой.",
+      "Проводил code review и создавал общую документацию по фронтенду.",
     ],
   },
   {
     role: "Full-Stack Engineer",
     company: "HexNetGroup",
-    period: "May 2023 — Sep 2025",
-    location: "Kazakhstan",
+    period: "Май 2023 — Сен 2025",
+    location: "Казахстан",
     bullets: [
-      "Built a full WebRTC video conferencing system — media streaming, Django Channels signaling, low latency.",
-      "Resolved N+1 database queries with select_related / prefetch_related — up to 2× faster query execution.",
-      "Designed REST APIs for high-load modules with stable client-server data sync.",
-      "Set up Docker containerization and CI/CD pipelines — feature release cycle cut by ~50%.",
-      "Maintained system architecture and API documentation for the engineering team.",
+      "Разработал полноценную систему видеоконференций на WebRTC: медиастриминг, сигналинг через Django Channels и низкая задержка.",
+      "Устранил N+1-запросы к базе данных с помощью select_related / prefetch_related, ускорив выполнение запросов до 2×.",
+      "Проектировал REST API для высоконагруженных модулей со стабильной синхронизацией данных между клиентом и сервером.",
+      "Настроил Docker-контейнеризацию и CI/CD-пайплайны, сократив цикл выпуска функций примерно на 50%.",
+      "Поддерживал архитектуру системы и API-документацию для команды разработки.",
     ],
   },
 ];
@@ -42,14 +42,12 @@ function RoleCard({ role, position }: { role: Role; position: number }) {
   return (
     <RevealItem y={36}>
       <div className="relative grid grid-cols-1 gap-10 border-t border-bone/10 py-12 md:grid-cols-12 md:gap-12 md:py-16">
-        {/* Position number */}
         <div className="md:col-span-2">
           <div className="font-mono text-[11px] uppercase tracking-[0.32em] text-gold">
             0{position}
           </div>
         </div>
 
-        {/* Role + company */}
         <div className="md:col-span-5">
           <div className="font-mono text-[11px] uppercase tracking-[0.28em] text-bone/45">
             {role.period} · {role.location}
@@ -62,18 +60,17 @@ function RoleCard({ role, position }: { role: Role; position: number }) {
           </div>
         </div>
 
-        {/* Bullets */}
         <ul className="space-y-4 md:col-span-5 md:pt-2">
-          {role.bullets.map((b) => (
+          {role.bullets.map((bullet) => (
             <li
-              key={b}
+              key={bullet}
               className="flex gap-4 text-balance text-sm leading-relaxed text-bone/70 md:text-base"
             >
               <span
                 aria-hidden
                 className="mt-2 block h-px w-4 shrink-0 bg-bone/30"
               />
-              <span>{b}</span>
+              <span>{bullet}</span>
             </li>
           ))}
         </ul>
@@ -88,24 +85,26 @@ export function Experience() {
       id="experience"
       className="relative w-full bg-ink px-6 py-28 md:px-12 md:py-40"
     >
+      <div className="mx-auto max-w-[1280px]">
       <Reveal>
         <div className="flex flex-col gap-10 md:flex-row md:items-end md:justify-between">
-          <SectionLabel index="03" title="Experience" />
+          <SectionLabel index="03" title="Опыт" />
           <p className="max-w-md text-balance font-sans text-base text-bone/55 md:text-right">
-            Two companies, two and a half years, full ownership of features end
-            to end.
+            Две компании, два с половиной года и полная ответственность за
+            функциональность от идеи до релиза.
           </p>
         </div>
       </Reveal>
 
       <RevealGroup className="mt-14 md:mt-20" stagger={0.15}>
-        {ROLES.map((r, i) => (
-          <RoleCard key={r.company} role={r} position={i + 1} />
+        {ROLES.map((role, index) => (
+          <RoleCard key={role.company} role={role} position={index + 1} />
         ))}
         <RevealItem>
           <div className="border-t border-bone/10" />
         </RevealItem>
       </RevealGroup>
+      </div>
     </section>
   );
 }
